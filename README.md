@@ -1,19 +1,38 @@
-
-# Bekam Python - 30 Days
+# Bekam Python — 30 Days 🐍
 
 Welcome to my 30-day Python learning journey.
 
-## Goals
-- Learn Python fundamentals.
-- Practice Python through exercises.
-- Build five practical mini-projects.
+This repository documents my progress as I learn Python through practical exercises, problem-solving, and mini-projects.
+
+## 🎯 Learning Goals
+
+- Master Python fundamentals and core programming concepts.
+- Practice Python through hands-on exercises.
+- Build practical mini-projects.
+- Explore embedding systems and Python applications in AI.
 - Learn FastAPI and REST API development.
-- Integrate Python with my MERN skills.
+- Explore how Python can complement my MERN Stack development skills.
 
-## Learning Approach
+## 📚 Learning Approach
 
-Learn → Practice → Build → Test → Commit → Push.
+**Learn → Practice → Build → Test → Commit → Push**
 
-**Author:** Bekam Bayizar
+I believe in learning by building, experimenting, solving problems, and consistently documenting my progress.
+
+## 🚀 Current Focus
+
+- Python fundamentals
+- Functions and Lambda
+- Data structures
+- Practical programming exercises
+- Embedding Systems
+
+## 👨‍💻 Author
+
+**Bekam Bayizar**
+
+Software Engineering Student | MERN Stack Developer
 
 **Start Date:** December 14, 2026
+
+**Challenge:** 30 Days of Python
